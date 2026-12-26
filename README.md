@@ -35,6 +35,22 @@ When triggered, the skill guides Claude through a structured estimation workflow
 | System-level ceiling (tool addition) | ~10% | Six studies |
 | System-level ceiling (workflow change) | 25-30% | Bain 2025 |
 
+## Installation
+
+Copy this repository to `~/.claude/skills/engineering-estimate`.
+
+## Usage
+
+Invoke the skill with an issue key, repo or design doc: `/engineering-estimate PROJ-123`. See [SKILL.md](SKILL.md) for the workflow and worked examples.
+
+## Documentation
+
+- [SKILL.md](SKILL.md): the skill (core workflow)
+- References: [complex estimation](references/complex-estimation.md), [estimation methodology](references/estimation-methodology.md), [tooling overview](references/tooling.md)
+- Research: [source research](research/estimation-methodology.md), [citations](research/citations.md), [citation audit](research/audit/citation-audit.md), [consistency review](research/audit/consistency-review.md)
+- Research dimensions: [context engineering](research/reference/context-engineering.md), [estimation frameworks](research/reference/estimation-frameworks.md), [existing tools](research/reference/existing-tools.md), [non-code estimation](research/reference/non-code-estimation.md), [orchestrator role](research/reference/orchestrator-role.md), [productivity multipliers](research/reference/productivity-multipliers.md), [risk and uncertainty](research/reference/risk-uncertainty.md), [team sizing](research/reference/team-sizing.md)
+- Tooling landscape: [overview](tooling/README.md), [SDD platforms](tooling/sdd-platforms.md), [IDE integration](tooling/ide-integration.md), [estimation-adjacent](tooling/estimation-adjacent.md), [gaps and opportunities](tooling/gaps-and-opportunities.md)
+
 ## Repository Structure
 
 ```
