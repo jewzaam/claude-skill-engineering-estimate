@@ -7,10 +7,10 @@ Survey of tools, platforms, and integrations relevant to spec-driven AI developm
 
 | Category | Tools Surveyed | Key Finding |
 |---|---|---|
-| [SDD Platforms](sdd-platforms.md) | Spec-Kit, Kiro, Tessl, OpenSpec | All produce task breakdowns but none produce estimation units natively |
-| [IDE Integration](ide-integration.md) | Superpowers, AGENTS.md, Cursor Rules, MCP servers | SDD tooling shifts effort from coding to specification, reinforcing the 16-39% coding share finding |
-| [Estimation-Adjacent](estimation-adjacent.md) | CostGPT, Devtimate, CodeScene, Faros AI, LinearB | LLMs achieve only 16% accuracy on story points; better at decomposition than quantification |
-| [Gaps & Opportunities](gaps-and-opportunities.md) | Drift detection, brownfield specs, multi-repo coordination | Spec-to-estimation intelligence is the highest-value gap but requires solving five prerequisite gaps first |
+| [SDD Platforms](../tooling/sdd-platforms.md) | Spec-Kit, Kiro, Tessl, OpenSpec | All produce task breakdowns but none produce estimation units natively |
+| [IDE Integration](../tooling/ide-integration.md) | Superpowers, AGENTS.md, Cursor Rules, MCP servers | SDD tooling shifts effort from coding to specification, reinforcing the 16-39% coding share finding |
+| [Estimation-Adjacent](../tooling/estimation-adjacent.md) | CostGPT, Devtimate, CodeScene, Faros AI, LinearB | LLMs achieve only 16% accuracy on story points; better at decomposition than quantification |
+| [Gaps & Opportunities](../tooling/gaps-and-opportunities.md) | Drift detection, brownfield specs, multi-repo coordination | Spec-to-estimation intelligence is the highest-value gap but requires solving five prerequisite gaps first |
 
 ## Cross-Cutting Findings
 
